@@ -17,7 +17,7 @@ permissions:
 
 env:
   REGISTRY: ghcr.io
-  IMAGE_OWNER: ShekharSinha7325
+  IMAGE_OWNER: shekharsinha7325
 
 jobs:
   docker:
